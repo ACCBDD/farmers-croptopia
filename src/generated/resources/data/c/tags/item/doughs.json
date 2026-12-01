@@ -1,5 +1,12 @@
 {
   "values": [
-    "#c:dough"
+    {
+      "id": "#c:dough/wheat",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:ghast_dough",
+      "required": false
+    }
   ]
 }
