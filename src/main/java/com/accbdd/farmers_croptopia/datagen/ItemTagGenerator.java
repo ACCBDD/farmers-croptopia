@@ -50,7 +50,7 @@ public class ItemTagGenerator extends ItemTagsProvider {
         tag(CommonTags.COOKED_SEAFOOD).addOptional(loc("croptopia:steamed_clams"));
         tag(CommonTags.DOUGH$WHEAT).add(ModItems.WHEAT_DOUGH.get(), Content.DOUGH);
         tag(CommonTags.DOUGH).addTag(CommonTags.DOUGH$WHEAT);
-        tag(CommonTags.DOUGHS).addTag(CommonTags.DOUGH);
+        tag(CommonTags.DOUGHS).addOptionalTag(CommonTags.DOUGH$WHEAT);
         tag(ItemTags.FISHES).addOptionalTag(CommonTags.RAW_SEAFOOD);
         tag(CommonTags.GRAIN$WHEAT).add(Items.WHEAT);
         tag(CommonTags.MILK).add(Items.MILK_BUCKET, Content.SOY_MILK, Content.MILK_BOTTLE, ModItems.MILK_BOTTLE.get());
@@ -248,6 +248,7 @@ public class ItemTagGenerator extends ItemTagsProvider {
 
         //my nether's delight
         tag(CommonTags.DOUGH).addOptional(loc("mynethersdelight:ghast_dough"));
+        tag(CommonTags.DOUGHS).addOptional(loc("mynethersdelight:ghast_dough"));
     }
 
     private static ResourceLocation loc(String str) {
